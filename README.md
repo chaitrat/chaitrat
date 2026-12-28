@@ -1,4 +1,4 @@
-### Hi, I'm Chaitra (CK)
+### Hi, I'm Chaitra
 
 I'm a data engineer with 7+ years across data engineering and data science. I build pipelines and data agents that people can trust on a Monday morning.
 
